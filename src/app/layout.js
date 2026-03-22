@@ -12,8 +12,8 @@ const poppins = Poppins({
 });
 
 export const metadata = {
-  title: "Rajashekhar Burri",
-  description: "Rajashekhar Burri is a Lead Salesforce Developer.",
+  title: "Varsha Eppala",
+  description: "Varsha Eppala is a Java Developer specializing in Spring Boot and Microservices.",
   icons: {
     icon: "/favicon.png",
   },
