@@ -73,51 +73,55 @@ const ProjectCard = ({
           </div>
         </Tilt>
         <div className="flex sm:flex lg:flex-col gap-8 mt-3">
-          <motion.div
-            ref={refLiveLink}
-            onMouseMove={onMouseMoveLiveLink}
-            onMouseLeave={onMouseLeave}
-            animate={{ x: positionLiveLink.x, y: positionLiveLink.y }}
-            transition={{
-              type: "spring",
-              stiffness: 130,
-              damping: 50,
-              mass: 0.1,
-            }}
-          >
-            <button
-              onClick={() => window.open(live_link, "_blank")}
-              className=" text-gradient lg:w-[10%] flex justify-center"
+          {live_link !== "#" && (
+            <motion.div
+              ref={refLiveLink}
+              onMouseMove={onMouseMoveLiveLink}
+              onMouseLeave={onMouseLeave}
+              animate={{ x: positionLiveLink.x, y: positionLiveLink.y }}
+              transition={{
+                type: "spring",
+                stiffness: 130,
+                damping: 50,
+                mass: 0.1,
+              }}
             >
-              <p className=" font-semibold text-sm lg:text-[24px] hover:scale-105 transition-all duration-200 flex gap-2 items-center p-3 border-2 rounded-full border-secondary text-[#915EFF] ">
-                <HiLink size={30} className=" " />
-              </p>
-            </button>
-          </motion.div>
-          <motion.div
-            ref={refSourceCodeLink}
-            onMouseMove={onMouseMoveSourceCodeLink}
-            onMouseLeave={onMouseLeave}
-            animate={{
-              x: positionSourceCodeLink.x,
-              y: positionSourceCodeLink.y,
-            }}
-            transition={{
-              type: "spring",
-              stiffness: 130,
-              damping: 50,
-              mass: 0.1,
-            }}
-          >
-            <button
-              onClick={() => window.open(source_code_link, "_blank")}
-              className=" text-gradient lg:w-[10%] flex justify-center"
+              <button
+                onClick={() => window.open(live_link, "_blank")}
+                className=" text-gradient lg:w-[10%] flex justify-center"
+              >
+                <p className=" font-semibold text-sm lg:text-[24px] hover:scale-105 transition-all duration-200 flex gap-2 items-center p-3 border-2 rounded-full border-secondary text-[#915EFF] ">
+                  <HiLink size={30} className=" " />
+                </p>
+              </button>
+            </motion.div>
+          )}
+          {source_code_link !== "#" && (
+            <motion.div
+              ref={refSourceCodeLink}
+              onMouseMove={onMouseMoveSourceCodeLink}
+              onMouseLeave={onMouseLeave}
+              animate={{
+                x: positionSourceCodeLink.x,
+                y: positionSourceCodeLink.y,
+              }}
+              transition={{
+                type: "spring",
+                stiffness: 130,
+                damping: 50,
+                mass: 0.1,
+              }}
             >
-              <p className="text-white font-semibold text-sm lg:text-[24px] hover:scale-105 transition-all duration-200 flex gap-2 items-center p-3 border-2 rounded-full border-secondary hover:bg-black ">
-                <ImGithub size={30} className=" text-[#915EFF]" />
-              </p>
-            </button>
-          </motion.div>
+              <button
+                onClick={() => window.open(source_code_link, "_blank")}
+                className=" text-gradient lg:w-[10%] flex justify-center"
+              >
+                <p className="text-white font-semibold text-sm lg:text-[24px] hover:scale-105 transition-all duration-200 flex gap-2 items-center p-3 border-2 rounded-full border-secondary hover:bg-black ">
+                  <ImGithub size={30} className=" text-[#915EFF]" />
+                </p>
+              </button>
+            </motion.div>
+          )}
         </div>
       </div>
 

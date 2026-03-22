@@ -66,12 +66,8 @@ const Navbar = memo(function Navbar() {
           className="flex items-center"
           onClick={handleLogoClick}
         >
-          <Image
-            src={initialLetterIcon}
-            alt="logo"
-            className="w-10 h-10 object-contain"
-          />
           <p className="text-white text-[18px] sm:text-[22px] md:text-[29px] font-bold cursor-pointer flex whitespace-nowrap">
+            <span className="text-[#915EFF]">V</span>
             {remainingLetters} &nbsp;
           </p>
         </Link>

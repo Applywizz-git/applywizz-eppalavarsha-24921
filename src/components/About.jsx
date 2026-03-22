@@ -49,14 +49,12 @@ const About = () => {
           variants={fadeIn("", "", 0.1, 1)}
           className='mt-4 text-secondary text-[18px] max-w-3xl leading-[30px] font-semibold'
         >
-          I'm a highly experienced Salesforce Certified Developer with over 10
-          years of IT expertise in designing, developing, and implementing
-          scalable CRM and web-based applications. I hold a Master's degree in
-          Computer Software Engineering from Stratford University. I specialize
-          in complex integrations using MuleSoft and SAP, and have deep
-          expertise across Salesforce Clouds including Manufacturing, Health,
-          and Service Clouds. Let's work together to build powerful,
-          data-driven solutions!
+          I'm a Java Developer with 4+ years of experience building scalable enterprise 
+          applications using Java, Spring Boot, Microservices, and REST APIs. I specialize 
+          in microservices architectures, Apache Kafka streaming pipelines, and Redis 
+          caching layers, while integrating backend services with React.js and TypeScript 
+          frontend applications. My expertise also includes Adobe Experience Manager (AEM), 
+          Apache Sling, and OSGi to deliver high-performance enterprise platforms.
         </motion.p>
         <Image src={color_sharp} alt="color-sharp" className="absolute z-[-1] h-80 -left-60 w-screen -top-20" />
         <Image src={astronaut} alt="astronaut" className="absolute z-[-1] h-80 -right-20 opacity-30 md:opacity-100 animation top-28" />

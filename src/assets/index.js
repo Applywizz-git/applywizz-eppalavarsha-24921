@@ -54,8 +54,10 @@ import gp_manufacturing from "./gp_manufacturing.png";
 import geneia_health from "./geneia_health.png";
 import ryder_logistics from "./ryder_logistics.png";
 import comcast_service from "./comcast_service.png";
-
 import rocket from "./rocket.png";
+
+import banking_platform from "./banking_platform.png";
+import financial_dashboard from "./financial_dashboard.png";
 
 export {
   initialLetterLogo,
@@ -112,4 +114,6 @@ export {
   salesforce,
   mulesoft,
   tableau,
+  banking_platform,
+  financial_dashboard,
 };

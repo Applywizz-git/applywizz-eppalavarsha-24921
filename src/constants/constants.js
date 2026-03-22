@@ -29,15 +29,19 @@ import {
   geneia_logo,
   ryder_logo,
   comcast_logo,
-  gp_manufacturing,
-  geneia_health,
-  ryder_logistics,
-  comcast_service,
   initialLetterLogo,
+  banking_platform,
+  financial_dashboard,
+  jwt,
+  postgresql,
+  shopify,
+  tesla,
+  meta,
+  starbucks,
 } from "../assets";
 
 const initialLetterIcon = initialLetterLogo;
-const remainingLetters = "ajashekhar";
+const remainingLetters = "arsha Eppala";
 
 export const navLinks = [
   {
@@ -64,51 +68,39 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Lead Salesforce Developer",
+    title: "Java Developer",
     icon: web,
   },
   {
-    title: "Salesforce CPQ Expert",
+    title: "Full Stack Engineer",
     icon: mobile,
   },
   {
-    title: "MuleSoft Integrator",
+    title: "Microservices Architect",
     icon: backend,
   },
   {
-    title: "AI & Analytics Specialist",
+    title: "Digital Content (AEM) Developer",
     icon: web,
   },
 ];
 
 const technologies = [
   {
-    name: "Salesforce CRM",
-    icon: salesforce,
+    name: "Java",
+    icon: java,
   },
   {
-    name: "MuleSoft",
-    icon: mulesoft,
-  },
-  {
-    name: "Tableau CRM",
-    icon: tableau,
-  },
-  {
-    name: "Apex",
-    icon: salesforce,
-  },
-  {
-    name: "LWC",
-    icon: salesforce,
-  },
-  {
-    name: "JavaScript",
-    icon: javascript,
+    name: "Spring Boot",
+    icon: backend,
   },
   {
     name: "React JS",
     icon: reactjs,
+  },
+  {
+    name: "TypeScript",
+    icon: typescript,
   },
   {
     name: "HTML 5",
@@ -119,205 +111,141 @@ const technologies = [
     icon: css,
   },
   {
-    name: "git",
-    icon: git,
+    name: "JavaScript",
+    icon: javascript,
   },
   {
-    name: "docker",
+    name: "MongoDB",
+    icon: mongodb,
+  },
+  {
+    name: "PostgreSQL",
+    icon: postgresql,
+  },
+  {
+    name: "Docker",
     icon: docker,
+  },
+  {
+    name: "git",
+    icon: git,
   },
 ];
 
 const experiences = [
   {
-    title: "Lead Salesforce Developer",
-    company_name: "Georgia-Pacific LLC",
-    icon: gp_logo,
-    iconBg: "#383E56",
-    date: "Jan 2022 – Present",
-    points: [
-      "Led the development efforts of a cross-functional team of over 10 Salesforce professionals to build and optimize custom Salesforce CRM solutions.",
-      "Implemented Salesforce Manufacturing Cloud, including tailored forecasting models and sales agreements using Apex, LWC, and SOQL.",
-      "Automated complex pricing models with Salesforce CPQ, resulting in a 40% reduction in the quote-to-cash cycle.",
-      "Integrated SAP ERP through MuleSoft using RESTful APIs for real-time data synchronization.",
-      "Developed advanced analytics dashboards in Tableau CRM for strategic decision-making."
-    ],
-  },
-  {
-    title: "Senior Salesforce Lightning Developer",
-    company_name: "Geneia",
-    icon: geneia_logo,
-    iconBg: "#E6DEDD",
-    date: "April 2018 – Dec 2021",
-    points: [
-      "Implemented Salesforce Health Cloud and integrated EHR systems using MuleSoft and HL7 standards.",
-      "Built a telehealth integration module using Twilio APIs for real-time video interactions.",
-      "Created custom LWCs and dynamic page layouts to optimize healthcare professional workflows.",
-      "Leveraged Salesforce Shield for encryption and compliance with HIPAA and GDPR regulations."
-    ],
-  },
-  {
-    title: "Salesforce Administrator/Developer",
-    company_name: "Ryder",
-    icon: ryder_logo,
-    iconBg: "#383E56",
-    date: "June 2017 – March 2018",
-    points: [
-      "Optimized fleet maintenance tracking with custom Apex triggers and LWCs.",
-      "Integrated Salesforce with Transportation Management Systems (TMS) and SAP via MuleSoft.",
-      "Developed custom CPQ solutions for logistics service pricing models.",
-      "Implemented Service Cloud features like Omni-Channel and Email-to-Case."
-    ],
-  },
-  {
-    title: "Salesforce Administrator / Developer",
+    title: "AEM / DCC Developer",
     company_name: "Comcast",
     icon: comcast_logo,
-    iconBg: "#E6DEDD",
-    date: "March 2016 - April 2017",
+    iconBg: "#383E56",
+    date: "Sep 2025 - Present",
     points: [
-      "Centralized customer interactions using Service Console and Omni-Channel routing.",
-      "Developed customized Apex triggers and Visualforce pages for customer service agents.",
-      "Integrated Salesforce with SAP and third-party tools like Jira and Outlook.",
-      "Maintained >90% test coverage for Apex code customizations."
+      "Engineered backend services using Java, Spring Boot, and REST APIs to manage media asset workflows within Adobe Experience Manager (AEM) DAM.",
+      "Built reusable digital content components with Apache Sling, OSGi, HTL (Sightly), HTML5, CSS3, and JavaScript.",
+      "Integrated React.js and TypeScript frontend modules with backend services using Spring Boot REST APIs.",
+      "Optimized high-traffic media delivery by configuring Akamai CDN caching strategies and Redis distributed caching.",
+      "Containerized Java microservices using Docker and Kubernetes to support scalable media processing services.",
     ],
   },
   {
-    title: "Salesforce Administrator/ Developer",
-    company_name: "Cyber Best Tech",
-    icon: salesforce,
-    iconBg: "#383E56",
-    date: "Jul 2014 – Dec 2015",
+    title: "Java Developer",
+    company_name: "Bluestone IT Solutions",
+    icon: shopify,
+    iconBg: "#E6DEDD",
+    date: "Feb 2024 - Aug 2025",
     points: [
-      "Gathered business requirements and collaborated with stakeholders to align Salesforce solutions with organizational objectives.",
-      "Participated in the end-to-end implementation of Salesforce Service Cloud, enhancing case management.",
-      "Set up automated workflows, approval processes, and custom notifications to streamline operations."
-    ]
-  }
+      "Engineered backend microservices using Java, Spring Boot, and REST APIs to support enterprise digital platforms.",
+      "Developed reusable backend modules with Spring Data JPA, Hibernate, and SQL Server to optimize data access layers.",
+      "Implemented Adobe Experience Manager (AEM) components using Apache Sling, OSGi, and HTL.",
+      "Integrated distributed caching using Redis with Spring Boot services to store frequently accessed session data.",
+    ],
+  },
+  {
+    title: "Java Developer",
+    company_name: "Wells Fargo",
+    icon: tesla,
+    iconBg: "#383E56",
+    date: "Jun 2023 - Jan 2024",
+    points: [
+      "Developed secure backend APIs using Java, Spring Boot, and REST APIs to handle customer account and transaction requests.",
+      "Strengthened financial service security by configuring Spring Security with OAuth2 and JWT authentication.",
+      "Optimized database interaction layers using Spring Data JPA and Hibernate with SQL Server and MySQL.",
+      "Built scalable backend modules using Java and Microservices Architecture with Spring Boot.",
+    ],
+  },
+  {
+    title: "Software Engineer",
+    company_name: "Intel",
+    icon: meta,
+    iconBg: "#E6DEDD",
+    date: "Jul 2019 – Jul 2021",
+    points: [
+      "Designed backend services using Java and REST APIs to capture and process device telemetry data stored in MySQL.",
+      "Implemented inter-service communication using JSON-based REST APIs, enabling monitoring applications to exchange device status information.",
+      "Optimized database operations through SQL query tuning on MySQL, improving execution efficiency for device activity queries.",
+      "Developed internal monitoring dashboards using HTML5, CSS3, and JavaScript.",
+    ],
+  },
 ];
 
 const projects = [
   {
-    name: "Manufacturing CRM & CPQ",
+    name: "Enterprise Microservices Banking Platform",
     description:
-      "A comprehensive CRM solution for Georgia-Pacific's manufacturing operations, featuring automated pricing models and SAP integration.",
+      "A scalable microservices-based banking platform built to manage accounts, transactions, and payments with high throughput.",
     features: [
-      "Custom forecasting models using Apex and LWC.",
-      "CPQ automation for complex pricing structures.",
-      "Real-time SAP ERP data synchronization via MuleSoft.",
-      "Tableau CRM dashboards for predictive analytics."
+      "Developed backend microservices using Java and Spring Boot for account and transaction management.",
+      "Implemented asynchronous communication using Apache Kafka for reliable event streaming.",
+      "Containerized services with Docker and Kubernetes for scalable cloud deployment.",
+      "Integrated Redis caching to reduce API response latency by 30%.",
     ],
     tags: [
       {
-        name: "Salesforce",
+        name: "Spring Boot",
         color: "blue-text-gradient",
       },
       {
-        name: "MuleSoft",
+        name: "Kafka",
         color: "green-text-gradient",
       },
       {
-        name: "CPQ",
+        name: "Kubernetes",
         color: "pink-text-gradient",
       },
       {
-        name: "LWC",
+        name: "Java",
         color: "orange-text-gradient",
       },
     ],
-    image: gp_manufacturing,
+    image: banking_platform,
     source_code_link: "#",
     live_link: "#",
   },
   {
-    name: "Healthcare Analytics Hub",
+    name: "Financial Data Analytics Dashboard",
     description:
-      "A secure patient management and analytics platform implemented for Geneia, integrating EHR systems and telehealth capabilities.",
+      "A real-time analytics dashboard for visualizing financial metrics and operational insights for internal business teams.",
     features: [
-      "Salesforce Health Cloud implementation.",
-      "HL7/FHIR integration via MuleSoft.",
-      "Telehealth module with Twilio APIs.",
-      "HIPAA/GDPR compliance with Salesforce Shield."
+      "Built backend data ingestion services using Python-based REST APIs.",
+      "Developed interactive dashboards using HTML5, CSS3, and JavaScript.",
+      "Implemented data validation and aggregation scripts using Python and SQL.",
+      "Improved accuracy of reporting datasets and reduced inconsistencies by 25%.",
     ],
     tags: [
       {
-        name: "Health-Cloud",
+        name: "Python",
         color: "blue-text-gradient",
       },
       {
-        name: "Twilio",
+        name: "SQL",
         color: "green-text-gradient",
       },
       {
-        name: "Shield",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "Tableau-CRM",
-        color: "orange-text-gradient",
-      },
-    ],
-    image: geneia_health,
-    source_code_link: "#",
-    live_link: "#",
-  },
-  {
-    name: "Fleet Logistics & Management",
-    description:
-      "A custom logistics dashboard for Ryder to optimize fleet maintenance and real-time shipment tracking.",
-    features: [
-      "Reusable LWCs for logistics dashboards.",
-      "TMS integration using REST APIs.",
-      "Automated fleet maintenance data synchronization.",
-      "Custom CPQ for tailored service pricing."
-    ],
-    tags: [
-      {
-        name: "LWC",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "Apex",
-        color: "green-text-gradient",
-      },
-      {
-        name: "TMS-API",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "Service-Cloud",
-        color: "orange-text-gradient",
-      },
-    ],
-    image: ryder_logistics,
-    source_code_link: "#",
-    live_link: "#",
-  },
-  {
-    name: "Comcast Service Console",
-    description:
-      "Centralized customer service console for Comcast agents, integrating multi-channel support and real-time analytics.",
-    features: [
-      "Service Console with Omni-Channel routing.",
-      "Live Agent features for real-time resolution.",
-      "SAP and Jira integrations via MuleSoft.",
-      "Einstein Analytics for churn rate tracking."
-    ],
-    tags: [
-      {
-        name: "Service-Console",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "Omni-Channel",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Einstein-Analytics",
+        name: "Data Mining",
         color: "pink-text-gradient",
       },
     ],
-    image: comcast_service,
+    image: financial_dashboard,
     source_code_link: "#",
     live_link: "#",
   },

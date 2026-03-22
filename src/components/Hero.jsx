@@ -95,9 +95,24 @@ const Hero = memo(function Hero() {
               transition={{ duration: 0.6, delay: 0.6 }}
               className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 text-[60px] lg:text-[110px] block pb-2"
             >
-              Rajashekhar
+              Varsha
             </motion.span>
           </motion.h1>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={introComplete ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.8, delay: 1 }}
+            className="mt-5"
+          >
+            <a
+              href="https://www.linkedin.com/in/varsha-e-439330253/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#915EFF] py-3 px-8 rounded-xl outline-none w-fit text-white font-bold shadow-md shadow-primary hover:bg-purple-700 transition-all duration-300 flex items-center gap-2"
+            >
+              LinkedIn
+            </a>
+          </motion.div>
         </div>
       </motion.div>
 
@@ -111,8 +126,8 @@ const Hero = memo(function Hero() {
           ref={slider}
           className="slider overflow-hidden text-secondary/30 text-[50px] sm:text-[80px] md:text-[120px] lg:text-[180px] pointer-events-none"
         >
-          <p ref={firstText}>Lead Salesforce Developer.</p>
-          <p ref={secondText}>Lead Salesforce Developer.</p>
+          <p ref={firstText}>Java Developer.</p>
+          <p ref={secondText}>Java Developer.</p>
         </div>
       </motion.div>
 

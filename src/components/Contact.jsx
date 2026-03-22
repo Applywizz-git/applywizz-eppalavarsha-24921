@@ -44,9 +44,9 @@ const Contact = () => {
         process.env.TEMPLATE_ID,
         {
           from_name: form.name,
-          to_name: "Rajashekhar Burri",
+          to_name: "Varsha Eppala",
           from_email: form.email,
-          to_email: "rajashekharburri18@gmail.com",
+          to_email: "V.eppala12@gmail.com",
           message: form.message,
         },
         process.env.PUBLIC_KEY
