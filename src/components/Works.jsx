@@ -156,7 +156,7 @@ const Works = () => {
     <>
       <div className="relative">
         <div>
-          <p id="work" className={`${styles.sectionSubText} `}>
+          <p className={`${styles.sectionSubText} `}>
             My work
           </p>
           <h2 className={`${styles.sectionHeadText}`}>Projects.</h2>
@@ -187,4 +187,4 @@ const Works = () => {
   );
 };
 
-export default SectionWrapper(Works, "");
+export default SectionWrapper(Works, "projects");

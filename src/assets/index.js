@@ -1,4 +1,4 @@
-import initialLetterLogo from "./logo.svg";
+import initialLetterLogo from "./logo.png";
 import backend from "./backend.png";
 import creator from "./creator.png";
 import mobile from "./mobile.png";
@@ -30,12 +30,19 @@ import reactNative from "./tech/react-native.png";
 import prisma from "./tech/prisma.svg";
 import trpc from "./tech/trpc.svg";
 import postgresql from "./tech/postgresql.png";
+import salesforce from "./tech/salesforce.png";
+import mulesoft from "./tech/mulesoft.png";
+import tableau from "./tech/tableau.png";
 
 import meta from "./company/meta.png";
 import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
 import speedvitals from "./company/speedvitals.png";
+import gp_logo from "./company/gp.png";
+import geneia_logo from "./company/geneia_logo.png";
+import ryder_logo from "./company/ryder_logo.png";
+import comcast_logo from "./company/comcast_logo.png";
 
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
@@ -43,6 +50,10 @@ import inkSync from "./ink.png";
 import tracker from "./tracker.png";
 import socialSphere from "./socialSphere.png";
 import vega from "./vega.png";
+import gp_manufacturing from "./gp_manufacturing.png";
+import geneia_health from "./geneia_health.png";
+import ryder_logistics from "./ryder_logistics.png";
+import comcast_service from "./comcast_service.png";
 
 import rocket from "./rocket.png";
 
@@ -78,6 +89,10 @@ export {
   tracker,
   socialSphere,
   vega,
+  gp_manufacturing,
+  geneia_health,
+  ryder_logistics,
+  comcast_service,
   nextjs,
   express,
   java,
@@ -85,9 +100,16 @@ export {
   nextauth,
   rocket,
   speedvitals,
+  gp_logo,
+  geneia_logo,
+  ryder_logo,
+  comcast_logo,
   nestjs,
   reactNative,
   prisma,
   trpc,
   postgresql,
+  salesforce,
+  mulesoft,
+  tableau,
 };

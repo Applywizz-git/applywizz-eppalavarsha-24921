@@ -63,7 +63,7 @@ const Navbar = memo(function Navbar() {
       <div className="w-full flex justify-between items-center max-w-7xl mx-auto">
         <Link
           href="/"
-          className="flex items-center gap-2"
+          className="flex items-center"
           onClick={handleLogoClick}
         >
           <Image
@@ -71,13 +71,12 @@ const Navbar = memo(function Navbar() {
             alt="logo"
             className="w-10 h-10 object-contain"
           />
-          <p className="text-white text-[29px] font-bold cursor-pointer flex relative right-2 ">
+          <p className="text-white text-[18px] sm:text-[22px] md:text-[29px] font-bold cursor-pointer flex whitespace-nowrap">
             {remainingLetters} &nbsp;
-            <span className="sm:block hidden"> </span>
           </p>
         </Link>
 
-        <ul className="list-none hidden sm:flex flex-row gap-10">
+        <ul className="list-none hidden sm:flex flex-row gap-4 md:gap-10">
           {navLinks.map((nav) => (
             <li
               key={nav.id}

@@ -58,13 +58,13 @@ const Hero = memo(function Hero() {
 
   return (
     <section
-      className={`relative z-[-1] w-full h-screen mx-auto banner overflow-hidden`}
+      className={`relative w-full h-screen mx-auto banner overflow-hidden`}
     >
       <motion.div
         initial={{ opacity: 0, x: -50 }}
         animate={introComplete ? { opacity: 1, x: 0 } : {}}
         transition={{ duration: 0.8, delay: 0.2 }}
-        className={`absolute inset-0 top-[150px] right-40 z-[-1] animation max-w-7xl mx-auto sm:px-16 px-6 flex flex-row items-start gap-5`}
+        className={`absolute inset-0 top-[120px] sm:top-[150px] z-10 max-w-7xl mx-auto sm:px-16 px-6 flex flex-row items-start gap-5`}
       >
         <div className="flex flex-col justify-center items-center mt-5">
           <motion.div
@@ -86,16 +86,16 @@ const Hero = memo(function Hero() {
             initial={{ opacity: 0, y: 30 }}
             animate={introComplete ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.8, delay: 0.3 }}
-            className={`font-black lg:text-[90px] sm:text-[60px] xs:text-[50px] text-[40px] lg:leading-[98px] mt-20 text-white`}
+            className={`font-black lg:text-[90px] md:text-[70px] sm:text-[60px] xs:text-[50px] text-[40px] leading-tight lg:leading-[115px] mt-20 text-white`}
           >
             Hi, I'm{" "}
             <motion.span
               initial={{ opacity: 0, scale: 0.8 }}
               animate={introComplete ? { opacity: 1, scale: 1 } : {}}
               transition={{ duration: 0.6, delay: 0.6 }}
-              className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 text-[60px] lg:text-[110px] block"
+              className="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 text-[60px] lg:text-[110px] block pb-2"
             >
-              Himanshu
+              Rajashekhar
             </motion.span>
           </motion.h1>
         </div>
@@ -105,14 +105,14 @@ const Hero = memo(function Hero() {
         initial={{ opacity: 0, y: 50 }}
         animate={introComplete ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.8, delay: 0.8 }}
-        className="sliderContainer md:z-[-10]"
+        className="sliderContainer z-0"
       >
         <div
           ref={slider}
-          className="slider overflow-hidden text-secondary text-[70px] lg:text-[200px]"
+          className="slider overflow-hidden text-secondary/30 text-[50px] sm:text-[80px] md:text-[120px] lg:text-[180px] pointer-events-none"
         >
-          <p ref={firstText}>Full-Stack Developer.</p>
-          <p ref={secondText}>Full-Stack Developer.</p>
+          <p ref={firstText}>Lead Salesforce Developer.</p>
+          <p ref={secondText}>Lead Salesforce Developer.</p>
         </div>
       </motion.div>
 
@@ -125,7 +125,7 @@ const Hero = memo(function Hero() {
           fetchPriority="high"
           src={heroImg}
           alt="hero"
-          className="z-[-2] absolute bottom-24 right-0 animation"
+          className="z-0 absolute bottom-0 right-0 h-[60%] sm:h-[70%] md:h-[80%] lg:h-auto w-auto object-contain opacity-40 lg:opacity-100 pointer-events-none animation"
           onLoad={() => setImageLoaded(true)}
         />
       </motion.div>

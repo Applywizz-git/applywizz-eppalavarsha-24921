@@ -12,8 +12,11 @@ const poppins = Poppins({
 });
 
 export const metadata = {
-  title: "Himanshu Sangwan",
-  description: "Himanshu Sangwan is a full stack developer.",
+  title: "Rajashekhar Burri",
+  description: "Rajashekhar Burri is a Lead Salesforce Developer.",
+  icons: {
+    icon: "/favicon.png",
+  },
 };
 
 export const viewport = {
